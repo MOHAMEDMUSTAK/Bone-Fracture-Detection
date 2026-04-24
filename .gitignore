@@ -1,0 +1,11 @@
+fracture_env/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.h5
+*.pt
+*.pth
+Dataset/
+weights/
